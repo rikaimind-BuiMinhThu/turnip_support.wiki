@@ -108,3 +108,9 @@ please access to [https://console.developers.google.com/apis/api/drive/overview?
 ```
 bundle exec rake turnip_support list_user list_user.yml
 ```
+
+### Run testing
+
+```
+bundle exec rspec spec/features/list_user.feature
+```
