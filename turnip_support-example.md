@@ -41,6 +41,27 @@ rails s
 
 ```
 bundle install
+bundle exec rake turnip_support init
 ```
 
 ### Create test case with google spread sheet
+
+- Create a spread sheet with content like below spread sheet
+https://docs.google.com/spreadsheets/d/1IHXpmlxUbkioauITZNgtFoYzlixHh1yKzsbD1w1aQ6Y/edit?usp=sharing
+
+- Create file `config.json`
+Follow [This tutorial](https://github.com/gimite/google-drive-ruby/blob/master/doc/authorization.md)
+Result is a file has content:
+
+```
+{
+ "client_id": "xxxxxxxxxxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com",
+ "client_secret": "xxxxxxxxxxxxxxxxxxxxxxxx"
+}
+```
+
+- Move this file to folder `spec/configs`
+- Create `spec/configs/list_user.yml` file with below content:
+```
+
+```
