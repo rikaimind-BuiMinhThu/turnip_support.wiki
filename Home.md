@@ -7,3 +7,4 @@ Welcome to the turnip_support wiki!
 - [Configuration](https://github.com/ThuBM/turnip_support/wiki/Configuration)
 - [All support actions](https://github.com/ThuBM/turnip_support/wiki/All-support-actions)
 - [All support expectation methods](https://github.com/ThuBM/turnip_support/wiki/All-support-expectation-methods)
+- [An example](https://github.com/ThuBM/turnip_support/wiki/turnip_support-example)
