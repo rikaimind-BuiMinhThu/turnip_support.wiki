@@ -42,7 +42,7 @@ rails s
   ```
 FactoryGirl.define do
   factory :user do
-    sequence(:loginid){|n| "user#{n}"}
+    sequence(:login_id){|n| "user#{n}"}
     sequence(:name){|n| "Admin User #{n}"}
     role {FactoryGirl.create :role}
     password "12345678"
