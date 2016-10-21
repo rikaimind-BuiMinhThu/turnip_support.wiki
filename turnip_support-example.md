@@ -41,10 +41,12 @@ rails s
   - `spec/factories/users.rb`
   ```
 FactoryGirl.define do
-  factory :role do
+  factory :user do
     sequence(:loginid){|n| "user#{n}"}
     sequence(:name){|n| "Admin User #{n}"}
     role {FactoryGirl.create :role}
+    password "12345678"
+    password_confirmation "12345678"
   end
 end
   ```
