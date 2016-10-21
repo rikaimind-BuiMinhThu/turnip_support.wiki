@@ -35,6 +35,28 @@ rails s
 
 - Open your browser and access to [http://localhost:3000/roles](http://localhost:3000/roles) to check.
 
+### Create factories for each model
+- Create folder `spec/factories`
+- Create 2 file with below contents:
+  - `spec/factories/users.rb`
+  ```
+FactoryGirl.define do
+  factory :role do
+    sequence(:loginid){|n| "user#{n}"}
+    sequence(:name){|n| "Admin User #{n}"}
+    role {FactoryGirl.create :role}
+  end
+end
+  ```
+  - `spec/factories/roles.rb`
+  ```
+FactoryGirl.define do
+  factory :role do
+    sequence(:name){|n| "role-#{n}"}
+  end
+end
+  ```
+
 ### Configuration
 - Add `gem "turnip_support", git: "git@github.com:ThuBM/turnip_support.git"` to `group :test` of your **Gemfile**
 - Run
