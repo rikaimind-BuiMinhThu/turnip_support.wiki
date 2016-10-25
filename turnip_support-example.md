@@ -38,8 +38,10 @@ rails s
 ### Create factories for each model
 - Create folder `spec/factories`
 - Create 2 file with below contents:
-  - `spec/factories/users.rb`
-  ```
+
+○ `spec/factories/users.rb`
+
+```
 FactoryGirl.define do
   factory :user do
     sequence(:login_id){|n| "user#{n}"}
@@ -49,15 +51,18 @@ FactoryGirl.define do
     password_confirmation "12345678"
   end
 end
-  ```
-  - `spec/factories/roles.rb`
-  ```
+```
+
+○ `spec/factories/roles.rb`
+
+```
+
 FactoryGirl.define do
   factory :role do
     sequence(:name){|n| "role-#{n}"}
   end
 end
-  ```
+```
 
 ### Configuration
 - Add `gem "turnip_support", git: "git@github.com:ThuBM/turnip_support.git"` to `group :test` of your **Gemfile**
